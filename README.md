@@ -45,6 +45,7 @@ Open-source tools for automating mechanical CAD with AI agents.
 | Tool | What it does |
 |---|---|
 | [ezdxf](https://github.com/mozman/ezdxf) | Reads, edits, and writes DXF drawings in Python, with tools for inspecting files and rendering SVG and PDF.<br>[Docs](https://ezdxf.readthedocs.io/) |
+| [Cadaver](https://github.com/Archee-Studio/cadaver) | Reads, edits, and converts DWG and DXF drawings from the command line, and renders them to PNG, SVG, and PDF without a CAD program. Research preview for macOS and Linux.<br>[Docs](https://github.com/Archee-Studio/cadaver/blob/main/docs/files.md) |
 
 CadQuery and build123d support STEP import/export; FreeCAD and text-to-cad also generate engineering drawings.
 

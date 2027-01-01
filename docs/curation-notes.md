@@ -14,6 +14,7 @@ Catalog descriptions were reviewed against upstream documentation on 2026-10-23.
 | OCP CAD Viewer | [README](https://github.com/bernhard-42/vscode-ocp-cad-viewer): supported libraries, measurements, selection, screenshots, debugging. |
 | CQ-editor | [README](https://github.com/CadQuery/CQ-editor): desktop editor, graphical debugger, object inspector, exports. |
 | ezdxf | [README](https://github.com/mozman/ezdxf): DXF operations and drawing/rendering add-ons. |
+| Cadaver | [README](https://github.com/Archee-Studio/cadaver) and [file formats](https://github.com/Archee-Studio/cadaver/blob/main/docs/files.md): DWG and DXF reading, editing, conversion, known limits. |
 | CADGenBench | [README](https://github.com/huggingface/cadgenbench): drawing reconstruction, STEP editing, submission contract, metrics. |
 | BenchCAD | [README](https://github.com/BenchCAD/BenchCAD-main): tasks, evaluator, dataset, CLI. |
 | neuralCAD-Edit | [Project page](https://autodeskailab.github.io/neuralCAD-Edit/): editing requests, expert references, evaluation. |
