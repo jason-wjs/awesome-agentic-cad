@@ -45,6 +45,7 @@
 | 工具 | 用途 |
 |---|---|
 | [ezdxf](https://github.com/mozman/ezdxf) | 用 Python 读写、修改 DXF 图纸，检查文件内容，并渲染为 SVG、PDF 等格式。<br>[文档](https://ezdxf.readthedocs.io/) |
+| [Cadaver](https://github.com/Archee-Studio/cadaver) | 用命令行读取、编辑和转换 DWG、DXF 图纸，并渲染为 PNG、SVG、PDF，无需安装 CAD 软件。研究预览版，支持 macOS 和 Linux。<br>[文档](https://github.com/Archee-Studio/cadaver/blob/main/docs/files.md) |
 
 CadQuery 和 build123d 支持 STEP 导入导出；FreeCAD 和 text-to-cad 还可生成工程图。
 
