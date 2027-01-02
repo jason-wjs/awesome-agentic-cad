@@ -22,6 +22,7 @@
 |---|---|
 | [CadQuery](https://github.com/CadQuery/cadquery) | Python 参数化建模库，支持工作平面、实体操作、嵌套装配和 STEP/DXF 导出。<br>[文档](https://cadquery.readthedocs.io/en/latest/) · [示例](https://cadquery.readthedocs.io/en/latest/examples.html) |
 | [build123d](https://github.com/gumyr/build123d) | 基于 Open CASCADE 的 Python 建模库，提供 builder 和代数式两套 API，用于创建草图、实体和装配。<br>[文档](https://build123d.readthedocs.io/en/latest/) · [示例](https://build123d.readthedocs.io/en/latest/introductory_examples.html) |
+| [Arc](https://github.com/Archee-Studio/arc) | 描述零件和装配的文本语言，检查单位、配合和规则，并输出工程图、STEP 和零件清单。处于早期阶段，提供命令行和 MCP 服务。<br>[文档](https://github.com/Archee-Studio/arc/blob/main/docs/language.md) · [示例](https://github.com/Archee-Studio/arc/blob/main/examples/flange.arcl) |
 | [FreeCAD](https://github.com/FreeCAD/FreeCAD) | 带 Python API 的桌面参数化 CAD 软件，支持约束草图、建模历史和工程图。<br>[文档](https://wiki.freecad.org/Getting_started) |
 
 ## Agents 与接入工具

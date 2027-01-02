@@ -6,6 +6,7 @@ Catalog descriptions were reviewed against upstream documentation on 2026-10-23.
 |---|---|
 | CadQuery | [README](https://github.com/CadQuery/cadquery): Python modeling, assemblies, exports. |
 | build123d | [README](https://github.com/gumyr/build123d) and [assembly docs](https://build123d.readthedocs.io/en/latest/assemblies.html): modeling interfaces, geometry, assembly, exchange. |
+| Arc | [README](https://github.com/Archee-Studio/arc), [commands](https://github.com/Archee-Studio/arc/blob/main/docs/cli.md) and [formats](https://github.com/Archee-Studio/arc/blob/main/docs/formats.md): language, checks, drawings, exports, MCP server. |
 | FreeCAD | [README](https://github.com/FreeCAD/FreeCAD): desktop modeling, Python API, constraints, drawings. |
 | text-to-cad | [README](https://github.com/earthtojake/text-to-cad): agent plugins/skills, build123d, viewer, drawings, manufacturing checks. |
 | Multi-Agent CAD | [README](https://github.com/Pan-Chera/Multi-Agent-CAD): staged workflow, build123d, assembly technology preview. |
