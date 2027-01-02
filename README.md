@@ -22,6 +22,7 @@ Open-source tools for automating mechanical CAD with AI agents.
 |---|---|
 | [CadQuery](https://github.com/CadQuery/cadquery) | Python parametric modeling with workplanes, solid operations, nested assemblies, and STEP/DXF export.<br>[Docs](https://cadquery.readthedocs.io/en/latest/) · [Examples](https://cadquery.readthedocs.io/en/latest/examples.html) |
 | [build123d](https://github.com/gumyr/build123d) | Open CASCADE-based Python modeling for sketches, solids, and assemblies, with builder and algebraic APIs.<br>[Docs](https://build123d.readthedocs.io/en/latest/) · [Examples](https://build123d.readthedocs.io/en/latest/introductory_examples.html) |
+| [Arc](https://github.com/Archee-Studio/arc) | A text language for parts and assemblies that checks units, fits and rules, and writes engineering drawings, STEP and parts lists. Early stage; has a CLI and an MCP server.<br>[Docs](https://github.com/Archee-Studio/arc/blob/main/docs/language.md) · [Example](https://github.com/Archee-Studio/arc/blob/main/examples/flange.arcl) |
 | [FreeCAD](https://github.com/FreeCAD/FreeCAD) | A desktop parametric modeler with a Python API, constrained sketches, model history, and engineering drawings.<br>[Docs](https://wiki.freecad.org/Getting_started) |
 
 ## Agents & integrations
